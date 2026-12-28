@@ -2,7 +2,7 @@
 
 Pre-registration of an evaluation of probabilistic election forecasters in the 2026 US House and Senate elections, based on the Brier decomposition into **α = E[(1−p)² | Y=1]** and **β = E[p² | Y=0]** and on the expected values of these quantities under calibration with correlated errors.
 
-**Status:** draft prepared on 2026-10-06; **not yet deposited**. It counts as a pre-registration only from the timestamp of the commit that first adds `preregistration_us_v1.md` to the public repository, which must happen **before 2026-11-03** (election day) and before any 2026 result is seen.
+**Status:** deposited. v1 on 2026-10-06 (tag `preregistration-us-v1`), Addendum 1 on 2026-10-26 (`preregistration-us-v1-addendum-1`) and Addendum 2 on 2026-11-03, before any 2026 result was seen (`preregistration-us-v1-addendum-2`). Addendum 3 (`preregistration-us-v1-addendum-3`), with the evaluation script, was deposited after election day and before the results were entered in the script; it states what the author had seen. The evaluation itself is pending.
 
 ## Contents
 
@@ -10,6 +10,8 @@ Pre-registration of an evaluation of probabilistic election forecasters in the 2
 |---|---|
 | `preregistration_us_v1.md` | the pre-registration (hypotheses, outcome rule, values fixed in advance, interpretation rules, limitations, hashes) |
 | `preregistration_us_v1.sha256` | SHA-256 of the pre-registration |
+| `preregistration_us_v1_addendum_{1,2,3}.md`, `.sha256` | addenda: definition of the final capture (1); final capture and expected values (2); evaluation script, rules left open by v1 and an erratum (3) |
+| `code/us_evaluate_2026.py` | evaluation script (Addendum 3; not one of the scripts frozen in v1) |
 | `code/` | frozen scripts (standard library only, except `us_national_shock.py`, which needs numpy, pandas and scipy) |
 | `outputs/reference_2026_house_probabilities.csv` | frozen probabilities of the fundamentals reference model (columns `cd`, `p_ref`; no third-party values) |
 | `data/README.md` | the third-party inputs the scripts need, with sources and SHA-256. **The data are not in this repository** |
